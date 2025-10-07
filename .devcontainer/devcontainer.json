@@ -1,0 +1,7 @@
+{
+  "name": "Docscan ML",
+  "context": "..",
+  "dockerFile": "../Dockerfile",
+  "runArgs": ["--gpus", "all", "-v", "${localWorkspaceFolder}/app:/app"],
+  "remoteUser": "root"
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
+*.tmp
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db

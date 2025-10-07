@@ -1,0 +1,7 @@
+names:
+- cmr
+- noncmr
+nc: 2
+test: out_data/test
+train: out_data/train
+val: out_data/val
